@@ -1,0 +1,7 @@
+# nbstripout: limpia los outputs del notebook antes de commitear
+*.ipynb filter=nbstripout
+*.zpln filter=nbstripout
+
+# nbdime: diff y merge del notebook celda por celda (opcional, ver README)
+*.ipynb diff=jupyternotebook
+*.ipynb merge=jupyternotebook
